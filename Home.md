@@ -5,7 +5,7 @@ Haxxis also has an in-built recording and choreography system which allows it to
 ***
 
 The Haxxis interface is segmented into three main components:
-- The Haxxis Workspace is where the user can create and modify the data processing side of the Package.
+- The [Haxxis Workspace](Basics/Manipulating%20the%20Workspace.md) is where the user can create and modify the data processing side of the Package.
 - The Choreography is where the user can modify the choreography of the package.
 - The Main View is the space where the visualization is rendered, and is displayed behind the Workspace and the Choreography.
 
